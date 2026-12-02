@@ -1,0 +1,17 @@
+{
+  "name": "stafette",
+  "version": "1.0.0",
+  "private": true,
+  "description": "2-Spieler-Strategiespiel im Browser – lokal, gegen den Bot oder online mit Raum-Code",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/server-test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

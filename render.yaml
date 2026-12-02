@@ -1,0 +1,9 @@
+# Render-Blueprint: auf render.com „New → Blueprint“ und dieses Repo wählen.
+services:
+  - type: web
+    name: stafette
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
